@@ -1,0 +1,11 @@
+__pycache__/
+*.db
+blockchain_data.json
+barcodes/
+assets (2).zip
+test_*.py
+implementation_plan.md
+walkthrough.md
+task.md
+.gemini/
+.agents/
